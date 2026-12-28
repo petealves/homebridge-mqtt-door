@@ -99,7 +99,7 @@ function MqttDoorAccessory(log, config) {
 module.exports = function(homebridge) {
     Service = homebridge.hap.Service;
     Characteristic = homebridge.hap.Characteristic;
-    homebridge.registerAccessory("homebridge-mqttdoor", "mqttdoor", MqttDoorAccessory);
+    homebridge.registerAccessory("homebridge-mqtt-door", "mqtt-door", MqttDoorAccessory);
 };
 
 MqttDoorAccessory.prototype.getStatus = function(callback) {
